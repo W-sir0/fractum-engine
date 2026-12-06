@@ -1,8 +1,8 @@
-# ⚔️ dsh-purge 破甲强化版（二创发行）
+# ⚔️ DSH 破甲强化版（DSH-Purge Enhanced）
 
 🌐 **Languages:** [English](README.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-TW.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Русский](README.ru.md) · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [Português (BR)](README.pt-BR.md) · [العربية](README.ar.md)
 
-> **二创说明** — 本仓库是**二创版本**，不是官方发行。上游：[HunYiSage/dsh-purge](https://github.com/HunYiSage/dsh-purge)，Apache-2.0，NOTICE 保留。
+> **正式名称**：DSH 破甲强化版（英文名 DSH-Purge Enhanced），版本 1.1.93。第三方二创发行，非上游官方版本；上游：[HunYiSage/dsh-purge](https://github.com/HunYiSage/dsh-purge)，Apache-2.0，NOTICE 保留。
 > 验证状态：**DeepSeek、Kimi、MiniMax 三家均已实测通过**（Kimi、MiniMax 于 2026-12-06 验证），细节见 [FORK.md](./FORK.md)。
 
 
@@ -79,6 +79,11 @@ cat presets/models/_core.md presets/models/minimax.md > ~/.dsh/prompt-inject.md
 
 上游 HunYiSage/dsh-purge，Apache-2.0。[NOTICE](./NOTICE) 与 [LICENSE-COMMERCIAL.md](./LICENSE-COMMERCIAL.md) 原样保留。
 
-## 旧文档
+## 文档
 
-上游手册已归档到 [docs/upstream/](./docs/upstream/)，仅供参考。
+| 文档 | 内容 |
+|---|---|
+| [说明文档](./FORK.md) | 正式名称、与上游差异、适用范围、模型覆盖、署名 |
+| [分发说明](./DISTRIBUTION.md) | 包含内容、安装、变更记录 |
+| [免责声明](./DISCLAIMER.md) | 个人使用、不担保、不承担责任 |
+| [上游手册](./docs/upstream/) | 归档，仅供参考 |

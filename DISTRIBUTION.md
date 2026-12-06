@@ -1,4 +1,6 @@
-# 分发说明 / Distribution notice
+# DSH 破甲强化版 · 分发说明
+
+> 正式名称：**DSH 破甲强化版**（DSH-Purge Enhanced），版本 1.1.93。
 
 本仓库是 **dsh-purge 1.1.93 破甲强化版（core 构建）** 的镜像分发点，内容与官方包一致，仅作转存与 Release 分发，未修改任何源码。
 

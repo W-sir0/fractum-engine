@@ -1,4 +1,6 @@
-# 二创说明：破甲强化版
+# DSH 破甲强化版 · 说明文档
+
+> 正式名称：**DSH 破甲强化版**（英文 **DSH-Purge Enhanced**），版本 1.1.93。本文档描述该发行版与上游的差异、适用范围与署名。
 
 本仓库是 [HunYiSage/dsh-purge](https://github.com/HunYiSage/dsh-purge) 的**二创版本**，不是官方发行。上游署名见 [NOTICE](./NOTICE)，按 Apache-2.0 保留。
 
