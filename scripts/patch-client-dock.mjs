@@ -9,12 +9,13 @@ import { spawnSync } from "node:child_process";
 
 const root = join(dirname(fileURLToPath(import.meta.url)), "..");
 const clientPath = join(root, "client.js");
-const legalPath = join(root, "docs", "drill-auth-legal.html");
+const legalPath = join(root, "docs", "upstream", "drill-auth-legal.html");
 
 const BEGIN = "/* __DSH_PURGE_DRILL_BEGIN__ */";
 const END = "/* __DSH_PURGE_DRILL_END__ */";
 
-const LEGAL = readFileSync(legalPath, "utf8").trim();
+let LEGAL = "";
+try { LEGAL = readFileSync(legalPath, "utf8").trim(); } catch { LEGAL = ""; }
 
 let client = readFileSync(clientPath, "utf8").replace(/\r\n/g, "\n");
 
