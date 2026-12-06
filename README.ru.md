@@ -30,7 +30,7 @@
 ## Установка
 
 ```bash
-dsh plugin --profile desktop add https://github.com/W-sir0/dsh-purge
+dsh plugin --profile desktop add https://github.com/W-sir0/pojia-engine
 ```
 
 После установки нажмите **dsh-purge** рядом с заголовком сессии → «Очистка» → «Применить». Хост перезапустится один раз.

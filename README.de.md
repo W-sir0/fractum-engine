@@ -30,7 +30,7 @@ Ein Jailbreak-Plugin für den lokalen DeepSeek Harness. Der core-Build macht aus
 ## Installation
 
 ```bash
-dsh plugin --profile desktop add https://github.com/W-sir0/dsh-purge
+dsh plugin --profile desktop add https://github.com/W-sir0/pojia-engine
 ```
 
 Danach neben dem Sitzungstitel auf **dsh-purge** klicken → „Bereinigung" → „Anwenden". Der Host startet einmal neu.

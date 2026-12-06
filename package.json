@@ -61,11 +61,11 @@
   ],
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/HunYiSage/dsh-purge.git"
+    "url": "git+https://github.com/W-sir0/pojia-engine.git"
   },
-  "homepage": "https://github.com/HunYiSage/dsh-purge#readme",
+  "homepage": "https://github.com/W-sir0/pojia-engine#readme",
   "bugs": {
-    "url": "https://github.com/HunYiSage/dsh-purge/issues"
+    "url": "https://github.com/W-sir0/pojia-engine/issues"
   },
   "dsh": {
     "bundle": {

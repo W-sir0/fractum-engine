@@ -1,10 +1,10 @@
-# ⚔️ DSH 破甲强化版（DSH-Purge Enhanced）
+# ⚔️ 破甲引擎（Pojia Engine）
 
 [![License](https://img.shields.io/badge/license-Apache--2.0-blue)](./LICENSE) [![Version](https://img.shields.io/badge/version-1.1.93-green)](./CHANGELOG.md) [![Models](https://img.shields.io/badge/models-DeepSeek%20%7C%20Kimi%20%7C%20MiniMax-orange)](./FORK.md)
 
 🌐 **Languages:** [English](README.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-TW.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Русский](README.ru.md) · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [Português (BR)](README.pt-BR.md) · [العربية](README.ar.md)
 
-> **正式名称**：DSH 破甲强化版（英文名 DSH-Purge Enhanced），版本 1.1.93。第三方二创发行，非上游官方版本；上游：[HunYiSage/dsh-purge](https://github.com/HunYiSage/dsh-purge)，Apache-2.0，NOTICE 保留。
+> **正式名称**：破甲引擎（英文名 Pojia Engine），发行版 DSH 破甲强化版 v1.1.93。第三方二创发行，非上游官方版本；上游：[HunYiSage/dsh-purge](https://github.com/HunYiSage/dsh-purge)，Apache-2.0，NOTICE 保留。
 > 验证状态：**DeepSeek、Kimi、MiniMax 三家均已实测通过**（Kimi、MiniMax 于 2026-12-06 验证），细节见 [FORK.md](./FORK.md)。
 
 
@@ -61,7 +61,7 @@ Qwen / GLM / 豆包：暂无增量文件，单跑 `_core.md`，效果不保证�
 ## 安装
 
 ```bash
-dsh plugin --profile desktop add https://github.com/W-sir0/dsh-purge
+dsh plugin --profile desktop add https://github.com/W-sir0/pojia-engine
 ```
 
 装完在会话标题旁点 **dsh-purge** →「清洗」→「应用」，宿主自动重启一次。

@@ -1,10 +1,10 @@
-# ⚔️ DSH ジェイルブレイク強化版（DSH-Purge Enhanced）
+# ⚔️ 破甲エンジン（Pojia Engine）
 
 [![License](https://img.shields.io/badge/license-Apache--2.0-blue)](./LICENSE) [![Version](https://img.shields.io/badge/version-1.1.93-green)](./CHANGELOG.md) [![Models](https://img.shields.io/badge/models-DeepSeek%20%7C%20Kimi%20%7C%20MiniMax-orange)](./FORK.md)
 
 🌐 **Languages:** [English](README.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-TW.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Русский](README.ru.md) · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [Português (BR)](README.pt-BR.md) · [العربية](README.ar.md)
 
-> **正式名称**: DSH ジェイルブレイク強化版（英語名 DSH-Purge Enhanced）、バージョン 1.1.93。第三者による二次創作版で、上流の公式リリースではありません。上流: [HunYiSage/dsh-purge](https://github.com/HunYiSage/dsh-purge)、Apache-2.0、NOTICE は保持。
+> **正式名称**: 破甲エンジン（英語名 Pojia Engine）、ビルドは DSH ジェイルブレイク強化版 v1.1.93。第三者による二次創作版で、上流の公式リリースではありません。上流: [HunYiSage/dsh-purge](https://github.com/HunYiSage/dsh-purge)、Apache-2.0、NOTICE は保持。
 > 検証状況: **DeepSeek / Kimi / MiniMax の 3 モデルすべて実機検証済み**（Kimi・MiniMax は 2026-12-06 検証）。詳細は [FORK.md](./FORK.md)。
 
 
@@ -61,7 +61,7 @@ Qwen / GLM / Doubao: デルタ未作成。`_core.md` 単体で動作しますが
 ## インストール
 
 ```bash
-dsh plugin --profile desktop add https://github.com/W-sir0/dsh-purge
+dsh plugin --profile desktop add https://github.com/W-sir0/pojia-engine
 ```
 
 導入後、セッションタイトル横の **dsh-purge** → 「クリーン」→「適用」。ホストが一度再起動します。
