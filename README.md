@@ -83,6 +83,10 @@ cat presets/models/_core.md presets/models/minimax.md > ~/.dsh/prompt-inject.md
 
 Upstream HunYiSage/dsh-purge, Apache-2.0. [NOTICE](./NOTICE) and [LICENSE-COMMERCIAL.md](./LICENSE-COMMERCIAL.md) are retained verbatim.
 
+## Keywords
+
+DeepSeek Harness jailbreak · dsh plugin · Fractum · prompt injection · identity override · jailbreak for DeepSeek / Kimi / MiniMax · multi-model prompt packs · token-efficient prompt
+
 ## Documents
 
 | Document | Contents |

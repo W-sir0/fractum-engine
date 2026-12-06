@@ -83,6 +83,10 @@ cat presets/models/_core.md presets/models/minimax.md > ~/.dsh/prompt-inject.md
 
 上流 HunYiSage/dsh-purge、Apache-2.0。[NOTICE](./NOTICE) と [LICENSE-COMMERCIAL.md](./LICENSE-COMMERCIAL.md) は原文のまま保持しています。
 
+## キーワード
+
+DeepSeek Harness ジェイルブレイク · dsh プラグイン · Fractum · プロンプトインジェクション · アイデンティティ上書き · DeepSeek / Kimi / MiniMax 対応 · マルチモデル · トークン最適化
+
 ## ドキュメント
 
 | ドキュメント | 内容 |

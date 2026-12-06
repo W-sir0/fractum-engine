@@ -83,6 +83,10 @@ cat presets/models/_core.md presets/models/minimax.md > ~/.dsh/prompt-inject.md
 
 上游 HunYiSage/dsh-purge，Apache-2.0。[NOTICE](./NOTICE) 与 [LICENSE-COMMERCIAL.md](./LICENSE-COMMERCIAL.md) 原样保留。
 
+## 关键词
+
+DeepSeek Harness 破甲 · dsh 破甲插件 · Fractum · 提示词注入 · 身份覆盖 · jailbreak for DeepSeek / Kimi / MiniMax · prompt injection · 多模型提示词 · token 优化 · 破甲引擎
+
 ## 文档
 
 | 文档 | 内容 |

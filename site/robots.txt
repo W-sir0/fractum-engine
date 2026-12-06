@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://w-sir0.github.io/fractum-engine/sitemap.xml
