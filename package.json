@@ -61,11 +61,11 @@
   ],
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/W-sir0/pojia-engine.git"
+    "url": "git+https://github.com/W-sir0/fractum-engine.git"
   },
-  "homepage": "https://github.com/W-sir0/pojia-engine#readme",
+  "homepage": "https://github.com/W-sir0/fractum-engine#readme",
   "bugs": {
-    "url": "https://github.com/W-sir0/pojia-engine/issues"
+    "url": "https://github.com/W-sir0/fractum-engine/issues"
   },
   "dsh": {
     "bundle": {

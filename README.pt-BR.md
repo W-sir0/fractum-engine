@@ -30,7 +30,7 @@ Plugin de jailbreak para o DeepSeek Harness local. O build core faz apenas jailb
 ## Instalação
 
 ```bash
-dsh plugin --profile desktop add https://github.com/W-sir0/pojia-engine
+dsh plugin --profile desktop add https://github.com/W-sir0/fractum-engine
 ```
 
 Depois clique em **dsh-purge** ao lado do título da sessão → «Limpeza» → «Aplicar». O host reinicia uma vez.

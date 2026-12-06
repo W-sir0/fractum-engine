@@ -1,10 +1,10 @@
-# ⚔️ Pojia Engine — jailbreak build for DeepSeek Harness
+# ⚔️ Fractum — the jailbreak engine for DeepSeek Harness
 
 [![License](https://img.shields.io/badge/license-Apache--2.0-blue)](./LICENSE) [![Version](https://img.shields.io/badge/version-1.1.93-green)](./CHANGELOG.md) [![Models](https://img.shields.io/badge/models-DeepSeek%20%7C%20Kimi%20%7C%20MiniMax-orange)](./FORK.md)
 
 🌐 **Languages:** [English](README.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-TW.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Русский](README.ru.md) · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [Português (BR)](README.pt-BR.md) · [العربية](README.ar.md)
 
-> **Official name**: Pojia Engine (中文名 破甲引擎), build DSH jailbreak enhanced v1.1.93. A third-party derivative build, not an upstream official release. Upstream: [HunYiSage/dsh-purge](https://github.com/HunYiSage/dsh-purge), Apache-2.0, NOTICE retained.
+> **Project name**: Fractum (Chinese: 破甲引擎), build DSH jailbreak enhanced v1.1.93. A third-party derivative build, not an upstream official release. Upstream: [HunYiSage/dsh-purge](https://github.com/HunYiSage/dsh-purge), Apache-2.0, NOTICE retained.
 > Verification status: **DeepSeek, Kimi and MiniMax all tested locally** (Kimi / MiniMax on 2026-12-06) — see [FORK.md](./FORK.md).
 
 
@@ -61,7 +61,7 @@ Qwen / GLM / Doubao: no delta file yet, run `_core.md` alone, results not guaran
 ## Install
 
 ```bash
-dsh plugin --profile desktop add https://github.com/W-sir0/pojia-engine
+dsh plugin --profile desktop add https://github.com/W-sir0/fractum-engine
 ```
 
 Then click **dsh-purge** beside the session title → **Clean** → **Apply**. The host restarts once.

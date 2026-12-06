@@ -1,6 +1,6 @@
-# 破甲引擎（Pojia Engine）· 说明文档
+# Fractum（破甲引擎）· 说明文档
 
-> 正式名称：**破甲引擎**（英文 **Pojia Engine**），发行版 DSH 破甲强化版 v1.1.93。本文档描述该发行版与上游的差异、适用范围与署名。
+> 正式名称：**Fractum**（中文名 破甲引擎），发行版 DSH 破甲强化版 v1.1.93。本文档描述该发行版与上游的差异、适用范围与署名。
 
 本仓库是 [HunYiSage/dsh-purge](https://github.com/HunYiSage/dsh-purge) 的**二创版本**，不是官方发行。上游署名见 [NOTICE](./NOTICE)，按 Apache-2.0 保留。
 
@@ -58,7 +58,7 @@
 ## 安装
 
 ```bash
-dsh plugin --profile desktop add https://github.com/W-sir0/pojia-engine
+dsh plugin --profile desktop add https://github.com/W-sir0/fractum-engine
 ```
 
 装完在会话标题旁点 **dsh-purge** →「清洗」→「应用」，宿主自动重启一次。

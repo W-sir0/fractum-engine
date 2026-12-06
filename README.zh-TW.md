@@ -30,7 +30,7 @@
 ## 安裝
 
 ```bash
-dsh plugin --profile desktop add https://github.com/W-sir0/pojia-engine
+dsh plugin --profile desktop add https://github.com/W-sir0/fractum-engine
 ```
 
 裝完在會話標題旁點 **dsh-purge** →「清洗」→「應用」，宿主會自動重啟一次。

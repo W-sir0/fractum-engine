@@ -30,7 +30,7 @@
 ## 설치
 
 ```bash
-dsh plugin --profile desktop add https://github.com/W-sir0/pojia-engine
+dsh plugin --profile desktop add https://github.com/W-sir0/fractum-engine
 ```
 
 설치 후 대화 제목 옆 **dsh-purge** → 「클린」 → 「적용」을 누르면 호스트가 한 번 재시작됩니다.
