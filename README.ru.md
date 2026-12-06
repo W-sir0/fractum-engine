@@ -1,9 +1,11 @@
 # ⚔️ DeepSeek Harness: усиленный джейлбрейк (dsh-purge, вторичная сборка)
 
-🌐 **Languages:** [English](README.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-TW.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Русский](README.ru.md) · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [Português (BR)](README.pt-BR.md) · [العربية](README.ar.md)
+🌐 **Языки README**<br>
+[English](README.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-TW.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Русский](README.ru.md)<br>
+[Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [Português&nbsp;(BR)](README.pt-BR.md) · [العربية](README.ar.md)
 
 > **О вторичной сборке** — это **вторичная сборка (二创)**, а не официальный релиз. Оригинал: [HunYiSage/dsh-purge](https://github.com/HunYiSage/dsh-purge), Apache-2.0, NOTICE сохранён.
-> Статус проверки: **DeepSeek, Kimi и MiniMax проверены на практике** (Kimi и MiniMax — 2026-12-06). Подробности в [FORK.md](./FORK.md).
+> См. [результаты локальной проверки](./README.md#local-verification).
 
 > **Отказ от ответственности** — только для личного использования. Ответственность за последствия несёт пользователь; авторы и сопровождающие не несут никакой ответственности. [DISCLAIMER.md](./DISCLAIMER.md)
 

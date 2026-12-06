@@ -1,9 +1,11 @@
 # ⚔️ DeepSeek Harness : jailbreak renforcé (dsh-purge, build dérivé)
 
-🌐 **Languages:** [English](README.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-TW.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Русский](README.ru.md) · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [Português (BR)](README.pt-BR.md) · [العربية](README.ar.md)
+🌐 **Lire ce README en**<br>
+[English](README.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-TW.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Русский](README.ru.md)<br>
+[Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [Português&nbsp;(BR)](README.pt-BR.md) · [العربية](README.ar.md)
 
 > **Note de build dérivé** — ceci est un **build dérivé (二创)**, pas une version officielle. Source : [HunYiSage/dsh-purge](https://github.com/HunYiSage/dsh-purge), Apache-2.0, NOTICE conservé.
-> État de vérification : **DeepSeek, Kimi et MiniMax vérifiés en usage réel** (Kimi et MiniMax le 2026-12-06). Détails dans [FORK.md](./FORK.md).
+> Consultez le [relevé des vérifications locales](./README.md#local-verification).
 
 > **Avis** — usage personnel uniquement. Vous assumez l'entière responsabilité des conséquences ; les auteurs n'offrent aucune garantie et déclinent toute responsabilité. [DISCLAIMER.md](./DISCLAIMER.md)
 

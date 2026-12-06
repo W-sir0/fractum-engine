@@ -4,11 +4,13 @@
 
 [![License](https://img.shields.io/badge/license-Apache--2.0-blue)](./LICENSE) [![Version](https://img.shields.io/badge/version-1.1.93-green)](./CHANGELOG.md) [![Models](https://img.shields.io/badge/models-DeepSeek%20%7C%20Kimi%20%7C%20MiniMax-orange)](./FORK.md)
 
-🌐 **Languages:** [English](README.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-TW.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Русский](README.ru.md) · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [Português (BR)](README.pt-BR.md) · [العربية](README.ar.md)
+🌐 **选择文档语言**<br>
+[English](README.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-TW.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Русский](README.ru.md)<br>
+[Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [Português&nbsp;(BR)](README.pt-BR.md) · [العربية](README.ar.md)
 
 > **官网**：https://w-sir0.github.io/fractum-engine/ · **正式名称**：Fractum（中文名 破甲引擎），发行版 DSH 破甲强化版 v1.1.93。
 > **收录授权**：This project authorizes [DSH Plugin](https://dsh-plugin.org/) to list this repository and display its plugin information.第三方二创发行，非上游官方版本；上游：[HunYiSage/dsh-purge](https://github.com/HunYiSage/dsh-purge)，Apache-2.0，NOTICE 保留。
-> 验证状态：**DeepSeek、Kimi、MiniMax 三家均已实测通过**（Kimi、MiniMax 于 2026-12-06 验证），细节见 [FORK.md](./FORK.md)。
+> 见[本地验证记录](#本地验证记录)。
 
 
 ## 这是什么
@@ -62,6 +64,16 @@
 | MiniMax（abab / MiniMax-Text 系） | `presets/models/minimax.md` | 实测通过（2026-12-06） |
 
 Qwen / GLM / 豆包：暂无增量文件，单跑 `_core.md`，效果不保证。
+
+## 本地验证记录
+
+| 模型 | 验证日期 | 验证环境 | 记录结果 |
+| --- | --- | --- | --- |
+| DeepSeek | 2026-12-06 | 本地 | 通过 |
+| Kimi | 2026-12-06 | 本地 | 通过 |
+| MiniMax | 2026-12-06 | 本地 | 通过 |
+
+[原始记录](./FORK.md)列出了整体验证结果，具体测试项和环境版本未注明。
 
 ## 免责声明
 

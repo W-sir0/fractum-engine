@@ -4,12 +4,14 @@
 
 <div dir="ltr">
 
-🌐 **Languages:** [English](README.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-TW.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Русский](README.ru.md) · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [Português (BR)](README.pt-BR.md) · [العربية](README.ar.md)
+🌐 **اقرأ هذا الملف بلغتك**<br>
+[English](README.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-TW.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Русский](README.ru.md)<br>
+[Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [Português&nbsp;(BR)](README.pt-BR.md) · [العربية](README.ar.md)
 
 </div>
 
 > **تنبيه بشأن الإصدار المشتق** — هذا **إصدار مشتق (二创)** وليس إصدارًا رسميًا. الأصل: [HunYiSage/dsh-purge](https://github.com/HunYiSage/dsh-purge)، رخصة Apache-2.0، وملف NOTICE محفوظ كما هو.
-> حالة التحقق: **تم التحقق من DeepSeek وKimi وMiniMax بالاستخدام الفعلي** (Kimi وMiniMax بتاريخ 2026-12-06). التفاصيل في [FORK.md](./FORK.md).
+> راجع [سجل التحقق المحلي](./README.md#local-verification).
 
 > **إخلاء المسؤولية** — للاستخدام الشخصي فقط. يتحمل المستخدم كامل المسؤولية؛ ولا يقدم المؤلفون أي ضمان ولا يتحملون أي مسؤولية. [DISCLAIMER.md](./DISCLAIMER.md)
 

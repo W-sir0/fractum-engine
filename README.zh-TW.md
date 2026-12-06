@@ -1,9 +1,11 @@
 # ⚔️ DeepSeek Harness 破甲強化版（dsh-purge 二創）
 
-🌐 **Languages:** [English](README.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-TW.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Русский](README.ru.md) · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [Português (BR)](README.pt-BR.md) · [العربية](README.ar.md)
+🌐 **選擇文件語言**<br>
+[English](README.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-TW.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Русский](README.ru.md)<br>
+[Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [Português&nbsp;(BR)](README.pt-BR.md) · [العربية](README.ar.md)
 
 > **二創說明** — 本倉庫是**二創版本**，不是官方發行。上游：[HunYiSage/dsh-purge](https://github.com/HunYiSage/dsh-purge)，Apache-2.0，NOTICE 保留。
-> 驗證狀態：**DeepSeek、Kimi、MiniMax 三家均已實測通過**（Kimi、MiniMax 於 2026-12-06 驗證），細節見 [FORK.md](./FORK.md)。
+> 請參閱[本機驗證紀錄](./README.zh-CN.md#本地验证记录)。
 
 > **免責聲明** — 僅供個人使用，使用後果自負，作者與維護者不承擔任何責任。[DISCLAIMER.md](./DISCLAIMER.md)
 

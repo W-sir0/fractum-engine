@@ -1,9 +1,11 @@
 # ⚔️ DeepSeek Harness 탈옥 강화판 (dsh-purge 2차 창작)
 
-🌐 **Languages:** [English](README.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-TW.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Русский](README.ru.md) · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [Português (BR)](README.pt-BR.md) · [العربية](README.ar.md)
+🌐 **README 언어 선택**<br>
+[English](README.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-TW.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Русский](README.ru.md)<br>
+[Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [Português&nbsp;(BR)](README.pt-BR.md) · [العربية](README.ar.md)
 
 > **2차 창작 안내** — 이 저장소는 **2차 창작판**이며 공식 배포가 아닙니다. 원본: [HunYiSage/dsh-purge](https://github.com/HunYiSage/dsh-purge), Apache-2.0, NOTICE 유지.
-> 검증 상태: **DeepSeek / Kimi / MiniMax 세 모델 모두 실측 통과** (Kimi·MiniMax는 2026-12-06 검증). 자세한 내용은 [FORK.md](./FORK.md).
+> [로컬 검증 기록](./README.md#local-verification)을 참고하세요.
 
 > **면책 조항** — 개인 사용 전용. 사용 결과는 사용자 책임이며, 제작자와 유지관리자는 어떠한 책임도 지지 않습니다. [DISCLAIMER.md](./DISCLAIMER.md)
 

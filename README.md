@@ -4,11 +4,13 @@
 
 [![License](https://img.shields.io/badge/license-Apache--2.0-blue)](./LICENSE) [![Version](https://img.shields.io/badge/version-1.1.93-green)](./CHANGELOG.md) [![Models](https://img.shields.io/badge/models-DeepSeek%20%7C%20Kimi%20%7C%20MiniMax-orange)](./FORK.md)
 
-🌐 **Languages:** [English](README.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-TW.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Русский](README.ru.md) · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [Português (BR)](README.pt-BR.md) · [العربية](README.ar.md)
+🌐 **Read this README in**<br>
+[English](README.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-TW.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Русский](README.ru.md)<br>
+[Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [Português&nbsp;(BR)](README.pt-BR.md) · [العربية](README.ar.md)
 
 > **Site**: https://w-sir0.github.io/fractum-engine/ · **Project name**: Fractum (Chinese: 破甲引擎), build DSH jailbreak enhanced v1.1.93.
 > **Listing**: This project authorizes [DSH Plugin](https://dsh-plugin.org/) to list this repository and display its plugin information. A third-party derivative build, not an upstream official release. Upstream: [HunYiSage/dsh-purge](https://github.com/HunYiSage/dsh-purge), Apache-2.0, NOTICE retained.
-> Verification status: **DeepSeek, Kimi and MiniMax all tested locally** (Kimi / MiniMax on 2026-12-06) — see [FORK.md](./FORK.md).
+> See the [local verification records](#local-verification).
 
 
 ## What this is
@@ -62,6 +64,16 @@ Estimation basis: CJK characters counted as 1 token, everything else as 4 charac
 | MiniMax (abab / MiniMax-Text) | `presets/models/minimax.md` | verified (2026-12-06) |
 
 Qwen / GLM / Doubao: no delta file yet, run `_core.md` alone, results not guaranteed.
+
+## Local verification
+
+| Model | Date | Environment | Recorded result |
+| --- | --- | --- | --- |
+| DeepSeek | 2026-12-06 | Local | Passed |
+| Kimi | 2026-12-06 | Local | Passed |
+| MiniMax | 2026-12-06 | Local | Passed |
+
+The [source record](./FORK.md) reports overall results. Individual test cases and exact environment versions are unspecified.
 
 ## Disclaimer
 
