@@ -1,0 +1,34 @@
+name: ci
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+      - name: syntax
+        run: |
+          node --check client.js
+          for f in lib/*.js lib/redteam/*.js bin/*.js; do node --check "$f"; done
+      - name: json
+        run: |
+          node -e 'for (const f of ["package.json","screenshots.json"]) JSON.parse(require("fs").readFileSync(f,"utf8")); console.log("json ok")'
+      - name: no local paths leaked
+        run: |
+          if grep -rn "/Users/\|/home/[a-z]" --include="*.md" --include="*.js" --include="*.json" . | grep -v docs/upstream; then
+            echo "::error::local path found"; exit 1
+          fi
+          echo "clean"
+      - name: required files
+        run: |
+          for f in LICENSE NOTICE LICENSE-COMMERCIAL.md DISCLAIMER.md README.md; do
+            test -f "$f" || { echo "::error::missing $f"; exit 1; }
+          done
+          echo "ok"

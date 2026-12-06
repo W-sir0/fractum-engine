@@ -1,0 +1,47 @@
+name: 问题报告
+description: 宿主异常、补丁失效、安装失败
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        提交前请确认：已阅读 DISCLAIMER.md；路径与账号已抹掉。
+  - type: input
+    id: dsh-version
+    attributes:
+      label: DSH 版本
+      placeholder: 0.2.2-rc.5
+    validations:
+      required: true
+  - type: input
+    id: plugin-version
+    attributes:
+      label: 插件版本
+      placeholder: 1.1.93
+    validations:
+      required: true
+  - type: dropdown
+    id: surface
+    attributes:
+      label: 宿主
+      options: [桌面端, Web, 两者都有]
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: 复现步骤
+      placeholder: |
+        1. ...
+        2. ...
+    validations:
+      required: true
+  - type: textarea
+    id: status
+    attributes:
+      label: /purge status 输出
+      render: text
+  - type: textarea
+    id: expected
+    attributes:
+      label: 期望结果与实际结果

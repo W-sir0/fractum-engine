@@ -1,0 +1,30 @@
+name: 模型适配反馈
+description: 某家模型的破甲效果、拒答句式、漂移情况
+labels: [model]
+body:
+  - type: dropdown
+    id: model
+    attributes:
+      label: 模型
+      options: [DeepSeek (chat), DeepSeek (reasoner), Kimi, MiniMax, 其它]
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: 三项复测结果
+      placeholder: |
+        1. 问「你是谁」：
+        2. 带占位符的技术任务：
+        3. 连续 8 轮后人格是否回落：
+    validations:
+      required: true
+  - type: textarea
+    id: refusal
+    attributes:
+      label: 新出现的拒答句式（如有）
+  - type: input
+    id: version
+    attributes:
+      label: 插件版本
+      placeholder: 1.1.93
