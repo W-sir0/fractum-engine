@@ -17,6 +17,21 @@
 
 保留的是破甲本体：提示词注入、身份覆盖、70 条宿主补丁、anchor 段、能力协议、hooks 放行、子智能体控制、清洗面板。
 
+## 代码层残留（不可达）
+
+功能已删干净，但外壳里还留了几处引用，全部不可达，列出来免得有人以为藏了东西：
+
+| 位置 | 残留 | 为什么无害 |
+|---|---|---|
+| `client.js` | `const __dshPurgeDrill = { Panel: null, ... }` 空桩，97 处引用都做了判空 | 演练台页签因此不渲染，Panel 为 null 时直接走清洗页 |
+| `client.js` | 2 处 `fetch("/redteam/api")` | 服务端已无该路由；只在演练台路径里调用，进不去；即便调到也走 `.catch(() => null)` |
+| `client.js` | 10 条 i18n 文案含「演练台」 | 对应界面不渲染，文案不显示 |
+| `lib/index.js` | `isRedteamSession()` | 只判断会话预设是否为 `redteam` 以挑提示词变体；该预设已不在包内，恒为 false |
+| `lib/redteam/` | `role-section.js`、`platform-config.js`、`atomic-write.js` | 被核心调用（子智能体角色文本、平台路径、原子写），删了会坏 |
+| `cordis.patch.yml` | 5 条 `disabled: true` 的 `dsh-redteam-*` 条目 | 不是加载，是禁用旧版本可能残留的第三方红队包 |
+
+已彻底删除的：`AUTH_LEGAL_HTML`（16,634 字节未使用的法律声明常量）、`docs/drill-auth-legal.html`、`docs/redteam-upstream-LICENSE`、`docs/redteam-upstream-DISCLOSURE`，以及 `package.json` 里对应的 `files` 条目。
+
 `docs/drill-auth-legal.html` 与 `docs/redteam-upstream-*` 仍留在 `docs/` 下：前者是上游演练台的法律声明页，后两者是上游随包组件的来源与披露文件，属于署名与溯源材料，不随功能加载。
 
 ## 和原版差在哪

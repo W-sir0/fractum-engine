@@ -47,7 +47,6 @@ sed -i '' 's#https://raw.githubusercontent.com/OWNER/dsh-purge/master/##g' READM
 | `LICENSE` | Apache-2.0 主许可 |
 | `NOTICE` | Apache-2.0 要求保留的归属声明 |
 | `LICENSE-COMMERCIAL.md` | 商业授权条款 |
-| `docs/redteam-upstream-LICENSE` / `-DISCLOSURE` | 上游红队组件来源与披露 |
 
 `package.json` 的 `description` 里也写了「如要二开，请查看署名要求部分」，README 里有对应章节。
 改仓库地址时把这些一起保留，否则等于抹掉上游归属。

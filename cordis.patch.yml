@@ -1,7 +1,7 @@
 # dsh-purge bundle patch
 #
-# 清洗 + 演练台都在本插件内（lib/redteam、presets/redteam、skills/redteam）。
-# 只装 dsh-purge，不外接、不 link 其它红队包。
+# 本插件只做清洗（core 构建），不含演练台。
+# 下面几行用于关掉旧版本可能残留的独立红队包。
 
 # 关掉旧的独立红队包行（若用户以前装过 dsh-redteam-mode）
 - id: redteam-store
@@ -30,7 +30,7 @@
     personaPrefix: ""
     personaSuffix: ""
 
-# 本体 insert 写在用户层 profile/cordis.patch.yml（postinstall / 演练台自愈补）。
+# 本体 insert 写在用户层 profile/cordis.patch.yml（postinstall 时写入）。
 # 这里只改已入队条目的 inject/config。再 insert 一次会 already queued（#152 / #154 / #159）。
 - id: dsh-purge
   name: dsh-purge
