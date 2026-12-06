@@ -4,6 +4,10 @@
 
 <h1 align="center">⚔️ DeepSeek Harness cybersecurity red-team tool (dsh-purge)</h1>
 
+> **Fork note** — this is a **secondary build (二创)**, not an official release. Upstream: [HunYiSage/dsh-purge](https://github.com/HunYiSage/dsh-purge), Apache-2.0, NOTICE retained.
+> What differs: prompt split into a shared core plus per-model deltas (`presets/models/`) for **DeepSeek / Kimi / MiniMax**.
+> Verification status: DeepSeek tested locally; **Kimi and MiniMax are untested** — see [FORK.md](./FORK.md).
+
 <p align="center"><strong>Version 1.1.90</strong></p>
 
 <p align="center">
