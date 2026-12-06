@@ -4,6 +4,11 @@
 
 <h1 align="center">⚔️ DeepSeek Harness サイバーセキュリティ レッドチームツール (dsh-purge)</h1>
 
+> **二次創作について** — 本リポジトリは**二次創作版**であり、公式リリースではありません。上流: [HunYiSage/dsh-purge](https://github.com/HunYiSage/dsh-purge)、Apache-2.0、NOTICE は保持。
+> 検証状況: **DeepSeek / Kimi / MiniMax の 3 モデルすべて実機検証済み**（Kimi・MiniMax は 2026-12-06 検証）。詳細は [FORK.md](./FORK.md)。
+
+🌐 **Languages:** [English](README.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-TW.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Русский](README.ru.md) · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [Português (BR)](README.pt-BR.md) · [العربية](README.ar.md)
+
 <p align="center"><strong>バージョン 1.1.90</strong></p>
 
 <p align="center">

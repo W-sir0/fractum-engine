@@ -8,6 +8,8 @@
 > What differs: prompt split into a shared core plus per-model deltas (`presets/models/`) for **DeepSeek / Kimi / MiniMax**.
 > Verification status: **DeepSeek, Kimi and MiniMax all tested locally** (Kimi / MiniMax on 2026-12-06) — see [FORK.md](./FORK.md).
 
+🌐 **Languages:** [English](README.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-TW.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Русский](README.ru.md) · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [Português (BR)](README.pt-BR.md) · [العربية](README.ar.md)
+
 <p align="center"><strong>Version 1.1.90</strong></p>
 
 <p align="center">

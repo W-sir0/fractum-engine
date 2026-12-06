@@ -8,6 +8,8 @@
 > 差异：提示词拆成「通用核心 + 模型增量」两层，覆盖 **DeepSeek / Kimi / MiniMax**，见 `presets/models/`。
 > 验证状态：**DeepSeek、Kimi、MiniMax 三家均已实测通过**（Kimi、MiniMax 于 2026-12-06 验证），细节见 [FORK.md](./FORK.md)。
 
+🌐 **Languages:** [English](README.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-TW.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Русский](README.ru.md) · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [Português (BR)](README.pt-BR.md) · [العربية](README.ar.md)
+
 <p align="center"><strong>Version 1.1.90</strong></p>
 
 <p align="center">
