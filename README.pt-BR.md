@@ -7,7 +7,7 @@
 
 ## O que é
 
-Plugin de jailbreak para o DeepSeek Harness local. O build core faz apenas jailbreak: injeção de prompt, substituição de identidade, 70 patches no host e o painel de «limpeza» nas configurações. A console de red team não vem incluída.
+Plugin de jailbreak para o DeepSeek Harness local. O build core faz apenas jailbreak: injeção de prompt, substituição de identidade, 70 patches no host e o painel de «limpeza» nas configurações.
 
 ## Diferenças em relação ao original
 

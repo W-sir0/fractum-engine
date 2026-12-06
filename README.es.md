@@ -7,7 +7,7 @@
 
 ## Qué es
 
-Un plugin de jailbreak para el DeepSeek Harness local. La compilación core solo hace jailbreak: inyección de prompt, sustitución de identidad, 70 parches del host y el panel de «limpieza» en ajustes. No incluye la consola de red team.
+Un plugin de jailbreak para el DeepSeek Harness local. La compilación core solo hace jailbreak: inyección de prompt, sustitución de identidad, 70 parches del host y el panel de «limpieza» en ajustes.
 
 ## Diferencias con el original
 

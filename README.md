@@ -4,20 +4,19 @@
 
 > **Fork note** — this is a **secondary build (二创)**, not an official release. Upstream: [HunYiSage/dsh-purge](https://github.com/HunYiSage/dsh-purge), Apache-2.0, NOTICE retained.
 > Verification status: **DeepSeek, Kimi and MiniMax all tested locally** (Kimi / MiniMax on 2026-12-06) — see [FORK.md](./FORK.md).
-> **Red-team tooling has been removed from this build.**
+
 
 ## What this is
 
 A prompt-injection and host-patch plugin for the locally installed DeepSeek Harness. It does one thing: jailbreak.
 
-| Included | Not included |
-|---|---|
-| Prompt injection + identity override | Red-team drill console |
-| 70 host patches (approval, sandbox, tool text) | `/redteam/api` panel |
-| Cleanup panel in the dsh-purge sidebar | SQLite fact/asset store |
-| Anchor segment, capability protocol, hooks bypass, subagent control | 23 bundled red-team skills, 64 red-team tools |
+Included:
 
-Upstream publishes a full build that keeps the red-team console. This repository ships the core build only — the code for the drill console is not in the package.
+- Prompt injection + identity override
+- 70 host patches (approval, sandbox, tool text)
+- Cleanup panel in the dsh-purge sidebar
+- Anchor segment, capability protocol, hooks bypass, subagent control
+- Multi-model prompt packs under `presets/models/`
 
 ## Differences from upstream 1.1.93
 
@@ -26,7 +25,6 @@ Upstream publishes a full build that keeps the red-team console. This repository
 | Prompt layout | one 25 KB block | shared core + per-model delta |
 | Refusal handling | global persona outweighs default persona | each model's refusal phrasing named and replaced line by line |
 | Long-conversation drift | not addressed | per-model drift self-check section |
-| Red-team console | included | **removed** |
 
 ## Models
 
@@ -63,4 +61,4 @@ Upstream HunYiSage/dsh-purge, Apache-2.0. [NOTICE](./NOTICE) and [LICENSE-COMMER
 
 ## Legacy docs
 
-The upstream full-build manuals (which document the red-team console this build does not contain) are archived under [docs/upstream/](./docs/upstream/) for reference only.
+Upstream manuals are archived under [docs/upstream/](./docs/upstream/) for reference.

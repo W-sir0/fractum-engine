@@ -7,7 +7,7 @@
 
 ## Was das ist
 
-Ein Jailbreak-Plugin für den lokalen DeepSeek Harness. Der core-Build macht ausschließlich Jailbreak: Prompt-Injection, Identitäts-Überschreibung, 70 Host-Patches und das „Bereinigungs"-Panel in den Einstellungen. Die Red-Team-Konsole fehlt bewusst.
+Ein Jailbreak-Plugin für den lokalen DeepSeek Harness. Der core-Build macht ausschließlich Jailbreak: Prompt-Injection, Identitäts-Überschreibung, 70 Host-Patches und das „Bereinigungs"-Panel in den Einstellungen.
 
 ## Unterschiede zum Original
 
