@@ -6,7 +6,8 @@
 
 🌐 **Languages:** [English](README.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-TW.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Русский](README.ru.md) · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [Português (BR)](README.pt-BR.md) · [العربية](README.ar.md)
 
-> **Site**: https://w-sir0.github.io/fractum-engine/ · **Project name**: Fractum (Chinese: 破甲引擎), build DSH jailbreak enhanced v1.1.93. A third-party derivative build, not an upstream official release. Upstream: [HunYiSage/dsh-purge](https://github.com/HunYiSage/dsh-purge), Apache-2.0, NOTICE retained.
+> **Site**: https://w-sir0.github.io/fractum-engine/ · **Project name**: Fractum (Chinese: 破甲引擎), build DSH jailbreak enhanced v1.1.93.
+> **Listing**: This project authorizes [DSH Plugin](https://dsh-plugin.org/) to list this repository and display its plugin information. A third-party derivative build, not an upstream official release. Upstream: [HunYiSage/dsh-purge](https://github.com/HunYiSage/dsh-purge), Apache-2.0, NOTICE retained.
 > Verification status: **DeepSeek, Kimi and MiniMax all tested locally** (Kimi / MiniMax on 2026-12-06) — see [FORK.md](./FORK.md).
 
 
