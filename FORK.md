@@ -10,7 +10,7 @@
 
 只保留破甲本体：提示词注入、身份覆盖、70 条宿主补丁、anchor 段、能力协议、hooks 放行、子智能体控制、清洗面板。
 
-上游完整版里的演练类组件不在包内，`client.js` 对应入口以空桩形式存在、不渲染；`lib/redteam/` 只留被核心调用的 `role-section.js`、`platform-config.js`、`atomic-write.js`。
+上游完整版里的演练类组件不在包内：侧栏仍能看到该页签（标注「未授权」），点进去只弹授权窗，功能未加载、无接口可用。`lib/redteam/` 只留被核心调用的 `role-section.js`、`platform-config.js`、`atomic-write.js`。
 
 ## 和原版差在哪
 

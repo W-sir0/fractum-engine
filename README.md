@@ -23,6 +23,12 @@ Included:
 - Anchor segment, capability protocol, hooks bypass, subagent control
 - Multi-model prompt packs under `presets/models/`
 
+## Interface
+
+![dsh-purge cleanup panel](docs/preview/dock-clean.png)
+
+**dsh-purge** next to the session title opens the side panel: patch progress, stable/test version switch, backup status, and the eight-step apply progress.
+
 ## Token cost
 
 The system prompt went from one large block to two layers, an order of magnitude smaller:

@@ -23,6 +23,12 @@
 - anchor 段、能力协议、hooks 放行、子智能体控制
 - `presets/models/` 下的多模型提示词包
 
+## 界面
+
+![dsh-purge 清洗面板](docs/preview/dock-clean.png)
+
+会话标题旁的 **dsh-purge** 打开右侧栏：补丁进度、正式版/测试版切换、备份状态、八步应用进度，一眼看清。
+
 ## 省 token
 
 系统提示从一整块改成两层，体积差一个量级：
