@@ -5,6 +5,8 @@
 > **Aviso de compilación derivada** — esta es una **compilación derivada (二创)**, no una versión oficial. Origen: [HunYiSage/dsh-purge](https://github.com/HunYiSage/dsh-purge), Apache-2.0, NOTICE conservado.
 > Estado de verificación: **DeepSeek, Kimi y MiniMax verificados en uso real** (Kimi y MiniMax el 2026-12-06). Detalles en [FORK.md](./FORK.md).
 
+> **Aviso legal** — solo para uso personal. Cada usuario asume toda la responsabilidad; los autores no ofrecen garantías ni asumen responsabilidad alguna. [DISCLAIMER.md](./DISCLAIMER.md)
+
 ## Qué es
 
 Un plugin de jailbreak para el DeepSeek Harness local. La compilación core solo hace jailbreak: inyección de prompt, sustitución de identidad, 70 parches del host y el panel de «limpieza» en ajustes.

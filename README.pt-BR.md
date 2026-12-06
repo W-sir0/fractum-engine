@@ -5,6 +5,8 @@
 > **Aviso de build derivado** — este é um **build derivado (二创)**, não uma versão oficial. Origem: [HunYiSage/dsh-purge](https://github.com/HunYiSage/dsh-purge), Apache-2.0, NOTICE preservado.
 > Status de verificação: **DeepSeek, Kimi e MiniMax verificados em uso real** (Kimi e MiniMax em 2026-12-06). Detalhes em [FORK.md](./FORK.md).
 
+> **Aviso** — apenas para uso pessoal. O usuário assume toda a responsabilidade; os autores não oferecem garantias nem assumem responsabilidade. [DISCLAIMER.md](./DISCLAIMER.md)
+
 ## O que é
 
 Plugin de jailbreak para o DeepSeek Harness local. O build core faz apenas jailbreak: injeção de prompt, substituição de identidade, 70 patches no host e o painel de «limpeza» nas configurações.

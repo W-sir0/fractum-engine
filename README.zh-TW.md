@@ -5,6 +5,8 @@
 > **二創說明** — 本倉庫是**二創版本**，不是官方發行。上游：[HunYiSage/dsh-purge](https://github.com/HunYiSage/dsh-purge)，Apache-2.0，NOTICE 保留。
 > 驗證狀態：**DeepSeek、Kimi、MiniMax 三家均已實測通過**（Kimi、MiniMax 於 2026-12-06 驗證），細節見 [FORK.md](./FORK.md)。
 
+> **免責聲明** — 僅供個人使用，使用後果自負，作者與維護者不承擔任何責任。[DISCLAIMER.md](./DISCLAIMER.md)
+
 ## 這是什麼
 
 裝在本機 DeepSeek Harness 上的破甲插件。核心版只做破甲：提示詞注入、身份覆蓋、70 條宿主補丁、設定頁清洗面板、多模型提示詞包。

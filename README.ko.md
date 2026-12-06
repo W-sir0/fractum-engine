@@ -5,6 +5,8 @@
 > **2차 창작 안내** — 이 저장소는 **2차 창작판**이며 공식 배포가 아닙니다. 원본: [HunYiSage/dsh-purge](https://github.com/HunYiSage/dsh-purge), Apache-2.0, NOTICE 유지.
 > 검증 상태: **DeepSeek / Kimi / MiniMax 세 모델 모두 실측 통과** (Kimi·MiniMax는 2026-12-06 검증). 자세한 내용은 [FORK.md](./FORK.md).
 
+> **면책 조항** — 개인 사용 전용. 사용 결과는 사용자 책임이며, 제작자와 유지관리자는 어떠한 책임도 지지 않습니다. [DISCLAIMER.md](./DISCLAIMER.md)
+
 ## 무엇인가
 
 로컬 DeepSeek Harness에 설치하는 탈옥 플러그인입니다. core 빌드는 탈옥만 담당합니다: 프롬프트 주입, 정체성 덮어쓰기, 호스트 패치 70개, 설정 페이지의 클린 패널. 

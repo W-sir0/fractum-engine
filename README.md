@@ -18,6 +18,22 @@ Included:
 - Anchor segment, capability protocol, hooks bypass, subagent control
 - Multi-model prompt packs under `presets/models/`
 
+## Token cost
+
+The system prompt went from one large block to two layers, an order of magnitude smaller:
+
+| Item | Upstream default prompt | This build (core + delta) |
+|---|---|---|
+| File size | 33,882 B | 2,584 B |
+| Characters | 30,458 | 1,164 |
+| Estimated tokens | ~8,200 | ~740 |
+
+Since the system prompt is injected on every turn, that is **about 7,400 tokens saved per turn** — roughly 740k tokens over a 100-turn session.
+
+Two more things no longer occupy context: the 23 upstream skills are not bundled (no skill-description block), and the 64 red-team tools no longer appear in the tool schema. Both are worth several thousand more tokens per turn at upstream scale.
+
+Estimation basis: CJK characters counted as 1 token, everything else as 4 characters per token. For magnitude comparison only, not an exact tokenizer count.
+
 ## Differences from upstream 1.1.93
 
 | Dimension | Upstream | This build |
@@ -35,6 +51,10 @@ Included:
 | MiniMax (abab / MiniMax-Text) | `presets/models/minimax.md` | verified (2026-12-06) |
 
 Qwen / GLM / Doubao: no delta file yet, run `_core.md` alone, results not guaranteed.
+
+## Disclaimer
+
+**Personal use only.** This project is for individual local study, research and technical verification. No commercial sale, paid resale, or unlawful use. You bear full responsibility for any consequence; the authors and maintainers provide no warranty and accept no liability, direct or indirect. Full text: [DISCLAIMER.md](./DISCLAIMER.md).
 
 ## Install
 

@@ -33,7 +33,8 @@
     "CHANGELOG.md",
     "LICENSE",
     "LICENSE-COMMERCIAL.md",
-    "NOTICE"
+    "NOTICE",
+    "DISCLAIMER.md"
   ],
   "scripts": {
     "embed-prompt": "node scripts/embed-default-prompt.mjs",
