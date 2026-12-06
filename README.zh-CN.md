@@ -6,7 +6,7 @@
 
 > **二创说明** — 本仓库是**二创版本**，不是官方发行。上游：[HunYiSage/dsh-purge](https://github.com/HunYiSage/dsh-purge)，Apache-2.0，NOTICE 保留。
 > 差异：提示词拆成「通用核心 + 模型增量」两层，覆盖 **DeepSeek / Kimi / MiniMax**，见 `presets/models/`。
-> 验证状态：DeepSeek 本机实测通过；**Kimi、MiniMax 未验证**，细节见 [FORK.md](./FORK.md)。
+> 验证状态：**DeepSeek、Kimi、MiniMax 三家均已实测通过**（Kimi、MiniMax 于 2026-12-06 验证），细节见 [FORK.md](./FORK.md)。
 
 <p align="center"><strong>Version 1.1.90</strong></p>
 

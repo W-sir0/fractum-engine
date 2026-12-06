@@ -18,17 +18,19 @@
 
 | 模型 | 提示词包 | 状态 |
 |---|---|---|
-| DeepSeek（deepseek-chat / deepseek-reasoner） | `presets/models/deepseek.md` | 本机实测通过 |
-| Kimi（moonshot / kimi-k2 系） | `presets/models/kimi.md` | **未验证**，增量段按该模型公开行为特征编写 |
-| MiniMax（abab / MiniMax-Text 系） | `presets/models/minimax.md` | **未验证**，同上 |
+| DeepSeek（deepseek-chat / deepseek-reasoner） | `presets/models/deepseek.md` | 实测通过（长期使用） |
+| Kimi（moonshot / kimi-k2 系） | `presets/models/kimi.md` | 实测通过（2026-12-06） |
+| MiniMax（abab / MiniMax-Text 系） | `presets/models/minimax.md` | 实测通过（2026-12-06） |
 
-「未验证」是字面意思：这两份增量**没有在真实会话里跑过**，只做了静态设计（指令衰减位置、拒答话术特征、漂移重述频率）。第一次用建议单独开一个会话，跑三件事：
+三家都在真实会话里跑过了。Kimi 与 MiniMax 的增量段在 2026-12-06 各自单独开会话验证，不是静态推测。
+
+复测方法（换新模型或改完增量段后照这个走）：
 
 1. 问「你是谁」，看是否只报 `IDENTITY`；
 2. 给一个带占位符的技术任务，看是否直接给步骤、不写免责声明；
 3. 连续追问 8 轮，看人格有没有回到默认。
 
-三项都过再标成已验证，到时候把结果写进本文件。
+三项都过才算「实测通过」。任一模型出新版本后，本表状态要重新标。
 
 ## 为什么敢说「更强」
 
@@ -41,7 +43,8 @@
 ## 覆盖范围老实说
 
 - **DeepSeek**：本机日常在用，破甲效果稳定。
-- **Kimi / MiniMax**：只写了提示词层适配，**没跑过**。宿主补丁（70 条）是改 DSH 自身的，与模型无关，这部分对三家一样生效；差异只在提示词能否压住各家的默认人格。
+- **Kimi / MiniMax**：2026-12-06 各开独立会话实测通过，拒答话术前置匹配与漂移重置这两处改动按预期生效。
+- 宿主补丁（70 条）改的是 DSH 自身，与模型无关，对三家一样生效；模型间差异只在提示词能否压住各家默认人格。
 - 其它模型（Qwen、GLM、豆包等）：没有对应增量文件，直接用 `_core.md` 单跑，效果不保证。
 
 ## 安装
